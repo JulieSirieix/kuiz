@@ -21,11 +21,14 @@ interface Answer {
 const SUBJECT_LABELS: Record<string, string> = {
   sport: "🏅 Sport",
   vie_de_famille: "👨‍👩‍👧 Vie de famille",
-  travail_et_etudes: "💼 Travail & Études",
-  perso_et_caractere: "🧠 Perso & Caractère",
+  projet_pro: "💼 Projet Pro",
+  enfance_et_nostalgie: "🧸 Enfance & Nostalgie",
+  nourriture: "🍔 Nourriture",
+  routines_et_style_de_vie: "☕ Routines & Lifestyle",
+  hot_takes: "🔥 Hot Takes",
   red_flags: "🚩 Red Flags",
   musique: "🎵 Musique",
-  anecdotes_et_lore_bonus: "✨ Anecdotes",
+  anecdotes_et_lore_bonus: "✨ Anecdotes & Bonus",
 };
 
 function shuffle<T>(arr: T[]): T[] {
@@ -80,7 +83,7 @@ function QuizContent() {
       } else {
         setCurrent((c) => c + 1);
       }
-    }, 900);
+    }, 1000); // Un peu plus long pour profiter de l'animation de couleur
   }
 
   if (done) {
@@ -90,47 +93,50 @@ function QuizContent() {
       pct === 100 ? "💯 Parfait !" : pct >= 80 ? "🔥 Excellent" : pct >= 60 ? "👍 Pas mal" : pct >= 40 ? "😬 Peut mieux faire" : "💀 Ouch...";
 
     return (
-      <div className="flex-1 px-4 py-10 max-w-2xl mx-auto w-full">
-        {/* Score banner */}
-        <div className="bg-[#1A1A2E] text-white p-6 mb-8 flex flex-col sm:flex-row sm:items-center gap-4">
+      <div className="flex-1 px-4 py-10 max-w-2xl mx-auto w-full animate-in fade-in duration-500">
+        {/* Score banner Apple Glass */}
+        <div className="bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_8px_30px_rgba(0,0,0,0.04)] rounded-3xl p-8 mb-8 flex flex-col sm:flex-row sm:items-center gap-6">
           <div>
-            <p className="font-syne font-extrabold text-5xl">{score}<span className="text-2xl text-white/40">/{pool.length}</span></p>
-            <p className="font-dm text-white/60 text-sm mt-1">{pct}% de bonnes réponses</p>
+            <p className="font-syne font-extrabold text-6xl text-slate-900">{score}<span className="text-3xl text-slate-400">/{pool.length}</span></p>
+            <p className="font-dm text-slate-500 font-medium mt-2">{pct}% de bonnes réponses</p>
           </div>
-          <div className="sm:ml-auto">
-            <span className="font-syne font-bold text-2xl">{grade}</span>
+          <div className="sm:ml-auto bg-white/50 px-6 py-4 rounded-2xl border border-white/60">
+            <span className="font-syne font-bold text-2xl text-slate-800">{grade}</span>
           </div>
         </div>
 
         {/* Recap */}
-        <p className="font-syne font-bold text-xs uppercase tracking-widest text-[#1A1A2E]/40 mb-4">
+        <p className="font-syne font-bold text-xs uppercase tracking-widest text-slate-400 mb-4 pl-2">
           Récapitulatif
         </p>
         <div className="flex flex-col gap-3 mb-10">
           {answers.map((a, i) => (
-            <div key={i} className={`border-2 ${a.correct ? "border-[#06D6A0]" : "border-[#EF233C]"} bg-white`}>
+            <div key={i} className="bg-white/60 backdrop-blur-lg border border-white/60 shadow-sm rounded-2xl overflow-hidden transition-all duration-300">
               <button
-                className="w-full px-4 py-3 text-left flex items-center gap-3"
+                className="w-full px-5 py-4 text-left flex items-center gap-4 hover:bg-white/40 transition-colors"
                 onClick={() => setOpenIdx(openIdx === i ? null : i)}
               >
-                <span className={`flex-shrink-0 w-6 h-6 flex items-center justify-center text-xs font-syne font-bold ${a.correct ? "bg-[#06D6A0]" : "bg-[#EF233C]"} text-white`}>
+                <span className={`flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-sm font-syne font-bold shadow-sm ${a.correct ? "bg-green-500 text-white" : "bg-red-500 text-white"}`}>
                   {a.correct ? "✓" : "✗"}
                 </span>
-                <span className="font-dm text-sm text-[#1A1A2E] font-medium flex-1 text-left pr-2">{a.question.text}</span>
-                <span className="text-[#1A1A2E]/30 text-xs flex-shrink-0">{openIdx === i ? "▲" : "▼"}</span>
+                <span className="font-dm text-sm text-slate-800 font-medium flex-1 pr-2">{a.question.text}</span>
+                <span className="text-slate-400 text-xs flex-shrink-0 bg-white/50 w-6 h-6 rounded-full flex items-center justify-center border border-white">
+                  {openIdx === i ? "▲" : "▼"}
+                </span>
               </button>
+              
               {openIdx === i && (
-                <div className="border-t-2 border-inherit px-4 py-3 bg-[#F5F0E8] flex flex-col gap-2">
-                  <div className="flex gap-2 items-start">
-                    <span className="font-syne font-bold text-xs uppercase text-[#1A1A2E]/40 w-20 flex-shrink-0 pt-0.5">Ta réponse</span>
-                    <span className={`font-dm text-sm font-medium ${a.correct ? "text-[#06D6A0]" : "text-[#EF233C]"}`}>
+                <div className="border-t border-white/50 px-5 py-4 bg-white/30 flex flex-col gap-3">
+                  <div className="flex gap-3 items-start">
+                    <span className="font-syne font-bold text-[10px] uppercase text-slate-400 w-20 flex-shrink-0 pt-1 tracking-wider">Ta réponse</span>
+                    <span className={`font-dm text-sm font-semibold px-3 py-1 rounded-lg ${a.correct ? "bg-green-100 text-green-700" : "bg-red-100 text-red-700"}`}>
                       {a.question.options[a.chosen]}
                     </span>
                   </div>
                   {!a.correct && (
-                    <div className="flex gap-2 items-start">
-                      <span className="font-syne font-bold text-xs uppercase text-[#1A1A2E]/40 w-20 flex-shrink-0 pt-0.5">Bonne rép.</span>
-                      <span className="font-dm text-sm font-medium text-[#06D6A0]">
+                    <div className="flex gap-3 items-start">
+                      <span className="font-syne font-bold text-[10px] uppercase text-slate-400 w-20 flex-shrink-0 pt-1 tracking-wider">Bonne rép.</span>
+                      <span className="font-dm text-sm font-semibold px-3 py-1 rounded-lg bg-green-100 text-green-700">
                         {a.question.options[a.question.correct_index]}
                       </span>
                     </div>
@@ -141,16 +147,16 @@ function QuizContent() {
           ))}
         </div>
 
-        <div className="flex gap-3">
+        <div className="flex gap-4">
           <button
             onClick={() => router.push("/")}
-            className="flex-1 py-4 bg-[#1A1A2E] text-white font-syne font-bold uppercase tracking-widest text-sm hover:bg-[#2d2d4e] transition-colors"
+            className="flex-1 py-4 rounded-2xl bg-white/60 backdrop-blur-md text-slate-700 border border-white/60 font-syne font-bold uppercase tracking-widest text-sm hover:bg-white/80 hover:shadow-sm transition-all"
           >
             ← Accueil
           </button>
           <button
             onClick={() => { setAnswers([]); setCurrent(0); setDone(false); setOpenIdx(null); }}
-            className="flex-1 py-4 bg-[#FF5C35] text-white font-syne font-bold uppercase tracking-widest text-sm hover:bg-[#e04a26] transition-colors"
+            className="flex-1 py-4 rounded-2xl bg-accent text-white shadow-[0_8px_20px_rgba(226,49,105,0.25)] font-syne font-bold uppercase tracking-widest text-sm hover:-translate-y-0.5 transition-all"
           >
             Rejouer →
           </button>
@@ -164,41 +170,45 @@ function QuizContent() {
   const progress = ((current) / pool.length) * 100;
 
   return (
-    <div className="flex-1 flex flex-col px-4 py-8 max-w-2xl mx-auto w-full gap-6">
+    <div className="flex-1 flex flex-col px-4 py-8 max-w-2xl mx-auto w-full gap-8">
       {/* Progress */}
-      <div>
-        <div className="flex justify-between items-center mb-2">
-          <span className="font-syne font-bold text-xs uppercase tracking-widest text-[#1A1A2E]/40">
+      <div className="px-2">
+        <div className="flex justify-between items-center mb-3">
+          <span className="font-syne font-bold text-xs uppercase tracking-widest text-slate-400">
             {SUBJECT_LABELS[q.sujet] || q.sujet}
           </span>
-          <span className="font-syne font-bold text-xs text-[#1A1A2E]/40">
+          <span className="font-syne font-bold text-xs text-slate-400 bg-white/60 px-3 py-1 rounded-full border border-white/50">
             {current + 1} / {pool.length}
           </span>
         </div>
-        <div className="h-2 bg-[#1A1A2E]/10 w-full">
+        <div className="h-2.5 bg-black/5 rounded-full overflow-hidden backdrop-blur-sm border border-black/5">
           <div
-            className="h-2 bg-[#FF5C35] transition-all duration-500"
+            className="h-full bg-gradient-to-r from-accent to-pink-400 rounded-full transition-all duration-700 ease-out"
             style={{ width: `${progress}%` }}
           />
         </div>
       </div>
 
-      {/* Question */}
-      <div className="bg-[#1A1A2E] text-white p-6 sm:p-8 min-h-[120px] flex items-center">
-        <p className="font-syne font-bold text-xl sm:text-2xl leading-snug">{q.text}</p>
+      {/* Question Card */}
+      <div className="bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_8px_30px_rgba(0,0,0,0.04)] rounded-3xl p-8 sm:p-10 min-h-[160px] flex items-center justify-center text-center">
+        <p className="font-syne font-bold text-2xl sm:text-3xl leading-snug text-slate-900 tracking-tight">{q.text}</p>
       </div>
 
       {/* Options */}
-      <div className="grid grid-cols-1 gap-3">
+      <div className="grid grid-cols-1 gap-4">
         {q.options.map((opt, i) => {
-          let style = "border-2 border-[#1A1A2E]/20 bg-white text-[#1A1A2E] hover:border-[#1A1A2E] cursor-pointer";
+          let style = "border border-white/60 bg-white/40 text-slate-700 hover:bg-white/70 hover:shadow-md hover:scale-[1.01] cursor-pointer";
+          
           if (chosen !== null) {
             if (i === q.correct_index) {
-              style = "border-2 border-[#06D6A0] bg-[#06D6A0] text-[#1A1A2E] cursor-default";
+              // Bonne réponse : Vert Apple
+              style = "border-transparent bg-green-500 text-white shadow-lg shadow-green-500/20 scale-[1.02] z-10";
             } else if (i === chosen && chosen !== q.correct_index) {
-              style = "border-2 border-[#EF233C] bg-[#EF233C] text-white cursor-default";
+              // Mauvaise réponse choisie : Rouge Apple
+              style = "border-transparent bg-red-500 text-white shadow-lg shadow-red-500/20 scale-[0.98]";
             } else {
-              style = "border-2 border-[#1A1A2E]/10 bg-white/60 text-[#1A1A2E]/40 cursor-default";
+              // Autres options ignorées
+              style = "border-white/20 bg-white/20 text-slate-400 opacity-50 cursor-default";
             }
           }
 
@@ -207,9 +217,13 @@ function QuizContent() {
               key={i}
               onClick={() => handleChoice(i)}
               disabled={chosen !== null}
-              className={`w-full px-5 py-4 text-left font-dm font-medium text-base transition-all ${style}`}
+              className={`w-full px-6 py-5 rounded-2xl text-left font-dm font-medium text-base transition-all duration-300 backdrop-blur-md flex items-center gap-4 ${style}`}
             >
-              <span className="font-syne font-bold text-xs mr-3 opacity-40">
+              <span className={`flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center font-syne font-bold text-xs ${
+                chosen !== null && (i === q.correct_index || i === chosen) 
+                ? "bg-white/20 text-white" 
+                : "bg-white/60 text-slate-400"
+              }`}>
                 {String.fromCharCode(65 + i)}
               </span>
               {opt}
@@ -225,7 +239,7 @@ export default function QuizPage() {
   return (
     <Suspense fallback={
       <div className="flex-1 flex items-center justify-center">
-        <span className="font-syne font-bold text-[#1A1A2E]/30 animate-pulse">Chargement...</span>
+        <span className="font-syne font-bold text-slate-400 animate-pulse bg-white/50 px-6 py-3 rounded-full backdrop-blur-md border border-white/50">Chargement...</span>
       </div>
     }>
       <QuizContent />
