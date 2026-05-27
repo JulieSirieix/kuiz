@@ -1,0 +1,1271 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "sujet": "sport",
+      "text": "Quel sport ai-je pratiqué le plus longtemps en club ?",
+      "options": ["Judo", "Basket", "Badminton", "Danse"],
+      "correct_index": 0
+    },
+    {
+      "id": 2,
+      "sujet": "sport",
+      "text": "À quelle fréquence est-ce que je fais du sport par semaine en ce moment ?",
+      "options": ["1 fois par semaine", "2 fois par semaine", "3 à 4 fois par semaine", "Tous les jours, je vis là-bas"],
+      "correct_index": 1
+    },
+    {
+      "id": 3,
+      "sujet": "sport",
+      "text": "Quelle est ma pire hantise quand je vais m'entraîner ?",
+      "options": ["Me blesser bêtement", "Oublier mes écouteurs", "Qu'il y ait trop de monde à la salle", "Devoir faire du cardio sur tapis"],
+      "correct_index": 2
+    },
+    {
+      "id": 4,
+      "sujet": "sport",
+      "text": "Quel est le sport que j'ai testé une fois et plus JAMAIS de ma vie ?",
+      "options": ["Le crossfit", "Le surf", "Franchement, aucun !", "L'équitation"],
+      "correct_index": 2
+    },
+    {
+      "id": 5,
+      "sujet": "sport",
+      "text": "Je préfère le sport en solo ou les sports collectifs ?",
+      "options": ["En solo (parce que je suis une rageuse)", "En collectif (l'esprit d'équipe avant tout)"],
+      "correct_index": 0
+    },
+    {
+      "id": 6,
+      "sujet": "sport",
+      "text": "Quel est mon accessoire ou équipement sportif fétiche dont je ne me sépare JAMAIS ?",
+      "options": ["Ma gourde fétiche", "Ma ventoline", "Mes gants", "Ma genouillère de l'espoir"],
+      "correct_index": 1
+    },
+    {
+      "id": 7,
+      "sujet": "sport",
+      "text": "Quelle est ma plus grande fierté ou ma plus belle réussite sportive ?",
+      "options": ["Gagner une ceinture noire au judo", "Les championnats de France de badminton au lycée", "Avoir tenu un gainage de 5 minutes", "Ne pas avoir abandonné la salle après deux semaines"],
+      "correct_index": 1
+    },
+    {
+      "id": 8,
+      "sujet": "sport",
+      "text": "À quelle heure de la journée est-ce que je préfère m'entraîner ?",
+      "options": ["Très tôt le matin, avant que le monde se réveille", "Entre midi et deux", "En fin d'après-midi", "Taaaaard le soir"],
+      "correct_index": 3
+    },
+    {
+      "id": 9,
+      "sujet": "sport",
+      "text": "Quel sport ai-je toujours voulu tester sans jamais oser sauter le pas ?",
+      "options": ["Le saut à l'élastique", "Le patinage artistique", "La boxe thaï", "Le pole dance"],
+      "correct_index": 1
+    },
+    {
+      "id": 10,
+      "sujet": "sport",
+      "text": "Si on parle de club de cœur, quel club a marqué ma vie de sportive ?",
+      "options": ["Le club de judo de ma ville", "Le club de badminton de Montlouis (ALVALM)", "Le PSG ou l'OM", "Aucun club en particulier"],
+      "correct_index": 1
+    },
+    {
+      "id": 11,
+      "sujet": "sport",
+      "text": "Quel est le sportif ou la sportive (ou duo) que j'admire le plus ?",
+      "options": ["Teddy Riner", "Les frères Popov (Badminton)", "Clarisse Agbegnenou", "Cristiano Ronaldo"],
+      "correct_index": 1
+    },
+    {
+      "id": 12,
+      "sujet": "sport",
+      "text": "Quel est le sport que je trouve le plus chiant à regarder à la télé ?",
+      "options": ["Le curling", "Le cyclisme", "La pétanque", "Le golf"],
+      "correct_index": 2
+    },
+    {
+      "id": 13,
+      "sujet": "sport",
+      "text": "Quel est le sport que je ne pratique pas du tout mais que j'adore regarder ?",
+      "options": ["Le patinage artistique", "Le hockey", "Le rugby", "La formule 1"],
+      "correct_index": 1
+    },
+    {
+      "id": 14,
+      "sujet": "sport",
+      "text": "Quelle est ma compétition internationale préférée à regarder ?",
+      "options": ["Les Jeux Olympiques", "La Coupe du Monde de football", "Le Tour de France", "Le tournoi de Roland-Garros"],
+      "correct_index": 0
+    },
+    {
+      "id": 15,
+      "sujet": "sport",
+      "text": "Quel est le pire maillot de sport que je possède ou que je trouve horrible ?",
+      "options": ["Un vieux maillot de foot fluo", "Mon ancien chasuble de collège", "Aucun maillot en particulier", "Le maillot officiel d'une équipe rivale"],
+      "correct_index": 1
+    },
+    {
+      "id": 16,
+      "sujet": "sport",
+      "text": "Quelle est ma pire pflesure ou douleur chronique liée au sport ?",
+      "options": ["Une entorse de la cheville", "Les périostites", "Une déchirure musculaire", "Une fracture du poignet"],
+      "correct_index": 1
+    },
+    {
+      "id": 17,
+      "sujet": "sport",
+      "text": "Sur un terrain ou à l'entraînement, quel est mon profil ?",
+      "options": ["Chill c'est qu'un sport", "Mauvaise perdante pro max"],
+      "correct_index": 1
+    },
+    {
+      "id": 18,
+      "sujet": "sport",
+      "text": "Quelle est la pire excuse que j'ai déjà sortie pour esquiver une séance ?",
+      "options": ["\"J'ai trop de devoirs/boulot\"", "\"J'ai mal au genou\"", "Juste \"la flemme\"", "\"Il pleut dehors\""],
+      "correct_index": 2
+    },
+    {
+      "id": 19,
+      "sujet": "sport",
+      "text": "Quelle musique me donne un coup de boost immédiat à l'entraînement ?",
+      "options": ["Katy Perry ou Maître Gims", "Du gros rap US bien lourd", "De la techno / Électro", "Du hard rock des années 80"],
+      "correct_index": 0
+    },
+    {
+      "id": 20,
+      "sujet": "sport",
+      "text": "Quel est mon snack ou ma boisson post-effort incontournable ?",
+      "options": ["Un shaker de protéine vanille", "Du chocolat ou un jus de fruit", "Une barre de céréales bio", "Une boisson énergétique bien chimique"],
+      "correct_index": 1
+    },
+    {
+      "id": 21,
+      "sujet": "sport",
+      "text": "Si j'étais payée des millions pour être athlète pro, dans quel sport je ferais carrière ?",
+      "options": ["Le tennis", "Le judo", "Le badminton", "L'athlétisme"],
+      "correct_index": 2
+    },
+    {
+      "id": 22,
+      "sujet": "sport",
+      "text": "Quelle est la honte suprême qui m'est arrivée pendant un match ou un entraînement ?",
+      "options": ["Oublier mon teeshirt sous mon kimono", "Me prendre le filet en pleine tête", "Exploser ma raquette sur la tête de mon pote en double", "Faire un slice revers et lacher la raquette"],
+      "correct_index": 2
+    },
+    {
+      "id": 23,
+      "sujet": "sport",
+      "text": "Est-ce que je suis plutôt team \"sport en extérieur\" ou \"sport en salle\" ?",
+      "options": ["En extérieur", "En salle"],
+      "correct_index": 1
+    },
+    {
+      "id": 24,
+      "sujet": "sport",
+      "text": "Quel est le défi sportif complètement fou que j'aimerais réaliser un jour ?",
+      "options": ["Gravir le Mont Blanc", "Courir un marathon", "Traverser la Manche à la nage", "Faire un Ironman"],
+      "correct_index": 1
+    },
+    {
+      "id": 25,
+      "sujet": "sport",
+      "text": "Quel est le sport dont je ne comprends absolument rien aux règles ?",
+      "options": ["Le Football", "Le Cricket", "Le Baseball", "Le Rugby"],
+      "correct_index": 1
+    },
+    {
+      "id": 26,
+      "sujet": "vie_de_famille",
+      "text": "Plus tard, est-ce que je veux des enfants ?",
+      "options": ["Oui", "Non"],
+      "correct_index": 0
+    },
+    {
+      "id": 27,
+      "sujet": "vie_de_famille",
+      "text": "Idéalement, combien d'enfants j'aimerais avoir ?",
+      "options": ["1 seul, l'enfant unique c'est bien", "2", "3 ou 4, une grande famille", "Aucun, juste des animaux"],
+      "correct_index": 1
+    },
+    {
+      "id": 28,
+      "sujet": "vie_de_famille",
+      "text": "Si j'ai des enfants un jour, quel genre de parent je pense être ?",
+      "options": ["Un parent poule ultra stressé", "Un parent militaire hyper strict", "Un parent chill, mais y'a des règles", "Un parent qui laisse tout faire"],
+      "correct_index": 2
+    },
+    {
+      "id": 29,
+      "sujet": "vie_de_famille",
+      "text": "Quel est le prénom de fille que j'adore et que je pourrais donner à mon enfant ?",
+      "options": ["Victoire", "Valentine", "Lola", "Adeline"],
+      "correct_index": 0
+    },
+    {
+      "id": 30,
+      "sujet": "vie_de_famille",
+      "text": "Comment je vois l'environnement idéal pour élever mes futurs enfants ?",
+      "options": ["La campagne", "La ville"],
+      "correct_index": 0
+    },
+    {
+      "id": 31,
+      "sujet": "vie_de_famille",
+      "text": "Pour vivre, je suis plutôt grande maison avec jardin ou appartement moderne ?",
+      "options": ["Grande maison avec jardin", "Appartement moderne en centre-ville"],
+      "correct_index": 1
+    },
+    {
+      "id": 32,
+      "sujet": "vie_de_famille",
+      "text": "Si on prend des animaux de compagnie en famille, ce sera quoi ?",
+      "options": ["Un gros chien", "Des chats", "Un rongeur ou des poissons", "Aucun animal chez moi"],
+      "correct_index": 1
+    },
+    {
+      "id": 33,
+      "sujet": "vie_de_famille",
+      "text": "Quel est l'animal de compagnie que je refuse CATEGORIQUEMENT d'avoir à la maison ?",
+      "options": ["Un lapin", "Un perroquet", "Un serpent", "Un furet"],
+      "correct_index": 2
+    },
+    {
+      "id": 34,
+      "sujet": "vie_de_famille",
+      "text": "Quelle est la tradition de mon enfance que je veux absolument reproduire avec ma famille ?",
+      "options": ["Faire des repas de famille régulièrement", "Aller au théâtre tous ensemble", "Faire des jeux vidéos tous les vendredis soirs", "Aller camper en forêt"],
+      "correct_index": 1
+    },
+    {
+      "id": 35,
+      "sujet": "vie_de_famille",
+      "text": "Sur quoi sera basée ma communication avec mes enfants ?",
+      "options": ["Cool, mais tu ne me caches rien", "L'interdiction pure et simple de sortir"],
+      "correct_index": 0
+    },
+    {
+      "id": 36,
+      "sujet": "vie_de_famille",
+      "text": "Quel est mon style de vacances idéal en famille ?",
+      "options": ["À la montagne / Randonnée", "À la mer"],
+      "correct_index": 1
+    },
+    {
+      "id": 37,
+      "sujet": "vie_de_famille",
+      "text": "Quel est l'endroit de vacances qui a marqué toute mon enfance ?",
+      "options": ["Arcachon", "Saint-Palais-sur-Mer", "La Baule", "Biarritz"],
+      "correct_index": 1
+    },
+    {
+      "id": 38,
+      "sujet": "vie_de_famille",
+      "text": "Quel animal aura le droit de dormir sur le lit (et aucun autre) ?",
+      "options": ["Mon chien", "Mon chat", "Mon mec", "Aucun, les animaux dorment par terre"],
+      "correct_index": 2
+    },
+    {
+      "id": 39,
+      "sujet": "vie_de_famille",
+      "text": "Si mon enfant veut faire le même sport que moi (le judo ou le bad), ma réaction sera...",
+      "options": ["\"Ah non pitié, change de sport\"", "Viens je t'apprends !", "Ok mais je ne viens pas voir tes matchs", "Je reste totalement indifférente"],
+      "correct_index": 1
+    },
+    {
+      "id": 40,
+      "sujet": "vie_de_famille",
+      "text": "Quel est le dessin animé de mon enfance que je vais FORCER mes enfants à regarder ?",
+      "options": ["Barbie", "Code Lyoko", "Les Totally Spies", "Les Winx"],
+      "correct_index": 2
+    },
+    {
+      "id": 41,
+      "sujet": "vie_de_famille",
+      "text": "Où est-ce que je me situe précisément dans ma fratrie ?",
+      "options": ["L'aînée", "La 2ème", "La petite dernière", "Enfant unique"],
+      "correct_index": 1
+    },
+    {
+      "id": 42,
+      "sujet": "vie_de_famille",
+      "text": "Quelle est la composition exacte de ma fratrie ?",
+      "options": ["1 frère et 1 sœur", "3 frères et 0 sœur", "2 sœurs et 1 frère", "2 frères et 2 sœurs"],
+      "correct_index": 1
+    },
+    {
+      "id": 43,
+      "sujet": "vie_de_famille",
+      "text": "Dans quelle ville ai-je grandi ?",
+      "options": ["Tours", "Veretz", "Montlouis", "Larçay"],
+      "correct_index": 1
+    },
+    {
+      "id": 44,
+      "sujet": "vie_de_famille",
+      "text": "Quelle est officiellement la pire source de dispute ou d'animation lors des repas de famille ?",
+      "options": ["Les choix politiques de chacun", "Mon tonton", "Les tricheries aux jeux de société", "Qui doit faire la vaisselle"],
+      "correct_index": 1
+    },
+    {
+      "id": 45,
+      "sujet": "vie_de_famille",
+      "text": "Qui est la personne de ma famille que j'appelle TOUJOURS en premier en cas de grosse galère ?",
+      "options": ["Ma mère", "Mon père", "Un de mes frères", "Mon tonton"],
+      "correct_index": 1
+    },
+    {
+      "id": 46,
+      "sujet": "vie_de_famille",
+      "text": "Quel est le plat de ma mère qui met tout le monde d'accord à la maison ?",
+      "options": ["Les paupiettes", "La carbonnade flamande", "Un poulet rôti du dimanche", "Une tartiflette"],
+      "correct_index": 1
+    },
+    {
+      "id": 47,
+      "sujet": "vie_de_famille",
+      "text": "Quel est le SEUL plat que mon père cuisine mieux que ma mère ?",
+      "options": ["Les gnocchis sauce roquefort", "Les pâtes à la carbonara", "La paëlla", "Les crêpes"],
+      "correct_index": 0
+    },
+    {
+      "id": 48,
+      "sujet": "vie_de_famille",
+      "text": "Quelle est la phrase de mes parents qui me fait le plus lever les yeux au ciel ?",
+      "options": ["\"Demande à ton père / ta mère\"", "On n'est pas au moulin ici", "Je te l'avais dit", "Tant que tu vis sous mon toit..."],
+      "correct_index": 2
+    },
+    {
+      "id": 49,
+      "sujet": "vie_de_famille",
+      "text": "Quelle est la manie ou le trait de caractère hérité de mes parents que j'assume moyen ?",
+      "options": ["Je suis ultra dépensière", "Je suis hyper têtue", "Je suis maniaque", "Je parle trop fort"],
+      "correct_index": 1
+    },
+    {
+      "id": 50,
+      "sujet": "vie_de_famille",
+      "text": "Si on devait résumer ma famille en un film ou une série, ce serait...",
+      "options": ["Fais pas ci, fais pas ça", "Bienvenue chez les Loud", "Malcolm", "Ma famille d'abord"],
+      "correct_index": 1
+    },
+    {
+      "id": 51,
+      "sujet": "projet_pro",
+      "text": "Quel est l'intitulé exact de ma formation actuelle ?",
+      "options": ["Licence Pro Informatique", "BUT Métiers du Multimédia et de l'Internet (MMI)", "BTS Services Informatiques aux Organisations (SIO)", "École d'ingénieur en Cybersécurité"],
+      "correct_index": 1
+    },
+    {
+      "id": 52,
+      "sujet": "projet_pro",
+      "text": "Quel a été le grand élément déclencheur qui m'a donné envie de bosser dans ce domaine ?",
+      "options": ["Un projet de jeu vidéo au collège", "Les ateliers Maker Kids", "Une vidéo YouTube de dev", "Le confinement de 2020"],
+      "correct_index": 1
+    },
+    {
+      "id": 53,
+      "sujet": "projet_pro",
+      "text": "Quelle est la matière ou le cours que je déteste le plus dans mon cursus ?",
+      "options": ["Graphisme", "Traitement de l'information", "Anglais", "Developpement back"],
+      "correct_index": 1
+    },
+    {
+      "id": 54,
+      "sujet": "projet_pro",
+      "text": "Quel est le projet (SAE) ou rendu de groupe qui m'a fait le plus péter un câble ?",
+      "options": ["La SAE 101", "La SAE 202", "La SAE 302", "La SAE 401"],
+      "correct_index": 2
+    },
+    {
+      "id": 55,
+      "sujet": "projet_pro",
+      "text": "Si je devais tout plaquer demain pour faire un métier manuel ou mon plan B, ce serait quoi ?",
+      "options": ["Ébéniste", "Fleuriste ou Photographe", "Boulangère / Pâtissière", "Tatoueuse"],
+      "correct_index": 1
+    },
+    {
+      "id": 56,
+      "sujet": "projet_pro",
+      "text": "Quel est mon \"job de rêve\" absolu (le poste précis que je vise à terme) ?",
+      "options": ["Product Owner", "Développeuse Front-End", "DevOps", "Data Scientist"],
+      "correct_index": 2
+    },
+    {
+      "id": 57,
+      "sujet": "projet_pro",
+      "text": "Dans quel genre d'entreprise ou de structure je me vois travailler plus tard ?",
+      "options": ["Une petite startup de 5 personnes", "Une grande entreprise avec un vrai service informatique", "En freelance complète depuis ma chambre", "Dans une agence de comm' locale"],
+      "correct_index": 1
+    },
+    {
+      "id": 58,
+      "sujet": "projet_pro",
+      "text": "Quel est le secteur d'activité dans lequel je refuse CATEGORIQUEMENT de bosser ?",
+      "options": ["Le secteur bancaire / la finance", "Tout ce qui touche à la maltraitance animale (abattoirs, etc.)", "Le secteur militaire / l'armement", "Les entreprises de grande distribution"],
+      "correct_index": 1
+    },
+    {
+      "id": 59,
+      "sujet": "projet_pro",
+      "text": "Est-ce que je me vois plutôt entrepreneuse ou salariée ?",
+      "options": ["Entrepreneuse à mon compte,", "Salariée plus tranquille"],
+      "correct_index": 1
+    },
+    {
+      "id": 60,
+      "sujet": "projet_pro",
+      "text": "Quel est l'avantage ou le \"perk\" indispensable que je chercherai dans mon futur job ?",
+      "options": ["Du télétravail à 100%", "Des horaires non imposés", "Des locaux ultra stylés avec table de ping-pong", "Des tickets resto à volonté"],
+      "correct_index": 1
+    },
+    {
+      "id": 61,
+      "sujet": "projet_pro",
+      "text": "En projet de groupe, quel est mon pire défaut ?",
+      "options": ["Je rends tout en retard", "Je ne fous rien et je laisse les autres bosser", "Je ne délègue pas", "Je change d'avis toutes les 5 minutes"],
+      "correct_index": 2
+    },
+    {
+      "id": 62,
+      "sujet": "projet_pro",
+      "text": "Quelle est ma plus grande force professionnelle ?",
+      "options": ["Mon organisation", "Ma détermination", "Mon esprit d'équipe", "Ma patience"],
+      "correct_index": 1
+    },
+    {
+      "id": 63,
+      "sujet": "projet_pro",
+      "text": "Quel profil de collègue va me donner envie de l'étrangler au bout de deux jours ?",
+      "options": ["Celui qui pose 50 questions à la minute", "Celui qui sait tout sur tout", "Celui qui arrive toujours en retard", "Celui qui fait du bruit en mangeant"],
+      "correct_index": 1
+    },
+    {
+      "id": 64,
+      "sujet": "projet_pro",
+      "text": "Mon espace de travail ressemble plutôt à quoi ?",
+      "options": ["Un bureau rangé", "Un bureau en bazard"],
+      "correct_index": 1
+    },
+    {
+      "id": 65,
+      "sujet": "projet_pro",
+      "text": "À quelle heure se situe mon pic de productivité ultime pour bosser efficacement ?",
+      "options": ["À l'aube, vers 6h du matin", "En début d'après-midi, vers 14h", "En fin de journée, vers 18h", "Très tard, vers 23h"],
+      "correct_index": 3
+    },
+    {
+      "id": 66,
+      "sujet": "projet_pro",
+      "text": "Est-ce que je me vois changer de métier régulièrement ou faire le même toute ma vie ?",
+      "options": ["Faire le même métier", "Me reconvertir régulièrement"],
+      "correct_index": 0
+    },
+    {
+      "id": 67,
+      "sujet": "projet_pro",
+      "text": "Travailler à l'étranger un jour : grand rêve ou flemme ?",
+      "options": ["Un grand rêve, je veux m'expatrier au bout du monde", "Pourquoi pas, mais uniquement pour des déplacements courts"],
+      "correct_index": 1
+    },
+    {
+      "id": 68,
+      "sujet": "projet_pro",
+      "text": "Quelle sera ma tenue réglementaire pour aller bosser ?",
+      "options": ["Tailleur", "Jean et t-shirt", "Survêtement complet pour être confort", "Fashion week"],
+      "correct_index": 1
+    },
+    {
+      "id": 69,
+      "sujet": "projet_pro",
+      "text": "Quel est mon niveau de tolérance au stress quand la deadline approche à grands pas ?",
+      "options": ["Totalement zen", "Niveau moyen", "Panique à bord", "Impossible de travailler"],
+      "correct_index": 1
+    },
+    {
+      "id": 70,
+      "sujet": "projet_pro",
+      "text": "Quel a été mon tout premier job d'été ou stage ?",
+      "options": ["Serveuse dans un resto", "À l'usine Anett", "Hôtesse de caisse chez super U", "Équipière chez Macdo"],
+      "correct_index": 1
+    },
+    {
+      "id": 71,
+      "sujet": "projet_pro",
+      "text": "Quelle est la plus grosse gaffe technique que j'ai commise pendant un stage ?",
+      "options": ["Faire planter tout le réseau de l'entreprise", "Supprimer le site web du client principal", "Vider entièrement une base de données", "Envoyer un mail à toute la boîte par erreur"],
+      "correct_index": 2
+    },
+    {
+      "id": 72,
+      "sujet": "projet_pro",
+      "text": "Quel est le cliché sur mon futur domaine (l'informatique/le dev) qui m'énerve le plus ?",
+      "options": ["\"Vous passez votre vie à jouer aux jeux vidéo\"", "\"Vous ne vous lavez pas\"", "C'est un métier de geek asocial", "Vous savez juste réparer des imprimantes"],
+      "correct_index": 1
+    },
+    {
+      "id": 73,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel était l'animal de mon tout premier doudou ?",
+      "options": ["Un ours", "Une vache", "Un lapin", "Un chat"],
+      "correct_index": 1
+    },
+    {
+      "id": 74,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Et comment s'appelait ce fameux doudou vache ?",
+      "options": ["Bella", "Marguerite", "Lola", "Noiraude"],
+      "correct_index": 2
+    },
+    {
+      "id": 75,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel était mon jeu de société préféré quand j'étais petite ?",
+      "options": ["Docteur Maboul", "Croc Carotte", "La Bonne Paye", "Le Monopoly Junior"],
+      "correct_index": 1
+    },
+    {
+      "id": 76,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel est le tout premier jeu vidéo auquel j'ai joué de ma vie ?",
+      "options": ["Mario Kart", "Sonic", "Crash Bandicoot", "Spyro the Dragon"],
+      "correct_index": 2
+    },
+    {
+      "id": 77,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quelle a été la toute première console de salon que j'ai possédée ?",
+      "options": ["La GameCube", "La PS1", "La PS2", "La Nintendo 64"],
+      "correct_index": 1
+    },
+    {
+      "id": 78,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel était mon goûter réconfortant ultime (et un peu bizarre) après l'école ?",
+      "options": ["Des pim's à l'orange", "Un pain au lait trempé dans du lait", "Des Prince avec du jus d'orange", "Une tartine de beurre avec du Nesquik"],
+      "correct_index": 1
+    },
+    {
+      "id": 79,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel genre d'enfant j'étais au quotidien ?",
+      "options": ["Une tempête ambulante, hyper turbulente", "Une enfant très sage et discrète"],
+      "correct_index": 1
+    },
+    {
+      "id": 80,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quelle était ma pire phobie ou terreur irrationnelle à l'école ?",
+      "options": ["Vomir à la cantine", "Devoir passer au tableau", "Aller dans les toilettes de l'école", "Les araignées dans la cour"],
+      "correct_index": 1
+    },
+    {
+      "id": 81,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel métier est-ce que je jurais vouloir faire quand j'avais 6-8 ans ?",
+      "options": ["Vétérinaire", "Maîtresse d'école", "Chanteuse", "Fleuriste"],
+      "correct_index": 1
+    },
+    {
+      "id": 82,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quelle était ma matière préférée absolue à l'école primaire ?",
+      "options": ["Les arts plastiques", "La musique", "Le sport", "Les maths"],
+      "correct_index": 1
+    },
+    {
+      "id": 83,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel était le style de cartable qui me rendait trop fière à la rentrée ?",
+      "options": ["Un sac Eastpak", "Un sac à roulettes Barbie", "Un cartable Tann's", "Un sac Diddl"],
+      "correct_index": 2
+    },
+    {
+      "id": 84,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Est-ce que j'ai déjà été punie sévèrement ou collée pendant ma scolarité ?",
+      "options": ["Oui, plusieurs fois pour bavardages", "Non, jamais"],
+      "correct_index": 1
+    },
+    {
+      "id": 85,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Comment s'appelait ma toute première meilleure amie ?",
+      "options": ["Chloé", "Léa", "Manon", "Laïla"],
+      "correct_index": 1
+    },
+    {
+      "id": 86,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel est le premier album CD que j'ai saigné en boucle sur mon lecteur ?",
+      "options": ["Mini World d'Indila", "Chambre 12 de Louane"],
+      "correct_index": 1
+    },
+    {
+      "id": 87,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel dessin animé de mon enfance me rend instantanément hyper nostalgique ?",
+      "options": ["Code Lyoko", "Slugterra", "Zou", "Inazuma Eleven"],
+      "correct_index": 1
+    },
+    {
+      "id": 88,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quelle était ma collection préférée dans la cour de récré ?",
+      "options": ["Les cartes Pokémon", "Les feuilles Diddl", "Les billes", "Les PetShop"],
+      "correct_index": 2
+    },
+    {
+      "id": 89,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quel cadeau de Noël ou d'anniversaire est resté gravé comme le meilleur de mon enfance ?",
+      "options": ["Un vélo tout neuf", "Ma première machine à coudre", "Une grande maison de poupée", "Une tablette tactile"],
+      "correct_index": 1
+    },
+    {
+      "id": 90,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Quelle punition de mes parents me faisait le plus rager et péter un câble ?",
+      "options": ["Être privée de dessert", "Me faire confisquer mes écrans", "Qu'on m'enlève la porte de ma chambre", "Être privée de sortie"],
+      "correct_index": 2
+    },
+    {
+      "id": 91,
+      "sujet": "enfance_et_nostalgie",
+      "text": "Dans la cour de récréation, j'étais dans quelle team ?",
+      "options": ["Team billes / cartes posée par terre", "Team foot / chat perché à courir partout", "Team discussion posée sur un banc", "Team corde à sauter & élastique"],
+      "correct_index": 3
+    },
+    {
+      "id": 92,
+      "sujet": "nourriture",
+      "text": "Quel est mon plat ultime de tous les temps, celui que je pourrais manger sans fin ?",
+      "options": ["Les burgers", "Les lasagnes", "Des pates", "Un bœuf bourguignon"],
+      "correct_index": 1
+    },
+    {
+      "id": 93,
+      "sujet": "nourriture",
+      "text": "Quelle est ma pire hantise culinaire (le truc qui me donne envie de vomir) ?",
+      "options": ["Les huîtres", "Le boudin", "Les haricots verts", "Le fromage bleu"],
+      "correct_index": 1
+    },
+    {
+      "id": 94,
+      "sujet": "nourriture",
+      "text": "Plutôt team sucré ou team salé ?",
+      "options": ["Team sucré", "Team salé"],
+      "correct_index": 0
+    },
+    {
+      "id": 95,
+      "sujet": "nourriture",
+      "text": "Qu'est-ce que je commande impérativement quand je vais au fast-food ?",
+      "options": ["Un triple cheeseburger", "Des oignons rings", "Des nuggets par 20", "Des frites au cheddar"],
+      "correct_index": 1
+    },
+    {
+      "id": 96,
+      "sujet": "nourriture",
+      "text": "Quel est le fruit que tout le monde adore mais que je déteste ?",
+      "options": ["La banane", "La cerise", "La pomme", "L'orange"],
+      "correct_index": 2
+    },
+    {
+      "id": 97,
+      "sujet": "nourriture",
+      "text": "Quelle est ma boisson préférée pour accompagner un bon repas ?",
+      "options": ["Du Coca-Cola", "De l'Ice Tea", "De l'eau pétillante", "Un jus de fruits"],
+      "correct_index": 1
+    },
+    {
+      "id": 98,
+      "sujet": "nourriture",
+      "text": "Quel est mon parfum de glace favori ?",
+      "options": ["Vanille", "Chocolat", "Yaourt", "Caramel"],
+      "correct_index": 2
+    },
+    {
+      "id": 99,
+      "sujet": "nourriture",
+      "text": "Moi en cuisine ?",
+      "options": ["\"micro-ondes, surgelés et plats préparés\"", "\"je cuisine à fond, j'adore ça\""],
+      "correct_index": 1
+    },
+    {
+      "id": 100,
+      "sujet": "nourriture",
+      "text": "Quel est le plat que je réussis le mieux quand je me mets officiellement aux fourneaux ?",
+      "options": ["Les pâtes aux crevettes", "Du poulet mariné", "Un fondant au chocolat", "Un gratin dauphinois"],
+      "correct_index": 1
+    },
+    {
+      "id": 101,
+      "sujet": "nourriture",
+      "text": "Quelle a été ma pire catastrophe culinaire ?",
+      "options": ["Brûler une pizza et déclencher le détécteur de fumée", "Des cookies ratés avec une texture de sable", "Confondre le sel et le sucre dans un gâteau", "Faire exploser un plat en verre dans le frigo"],
+      "correct_index": 1
+    },
+    {
+      "id": 102,
+      "sujet": "nourriture",
+      "text": "Quel ingrédient \"secret\" j'ai tendance à foutre absolument partout ?",
+      "options": ["Du piment d'Espelette", "De l'ail en poudre", "Du miel", "De la sauce soja"],
+      "correct_index": 2
+    },
+    {
+      "id": 103,
+      "sujet": "nourriture",
+      "text": "Le mélange sucré-salé dans un plat, pour moi c'est...",
+      "options": ["Un grand OUI, j'adore ça !", "Un grand NON, c'est criminel"],
+      "correct_index": 0
+    },
+    {
+      "id": 104,
+      "sujet": "nourriture",
+      "text": "Quel est mon type de cuisine du monde préféré ?",
+      "options": ["La cuisine italienne", "La cuisine japonaise", "La cuisine mexicaine", "La cuisine indienne"],
+      "correct_index": 1
+    },
+    {
+      "id": 105,
+      "sujet": "nourriture",
+      "text": "Le matin au petit-déjeuner, qu'est-ce que je mange en général ?",
+      "options": ["Des céréales avec du lait", "Rien du tout", "Des tartines beurre confiture", "Un smoothie"],
+      "correct_index": 1
+    },
+    {
+      "id": 106,
+      "sujet": "nourriture",
+      "text": "Le lait...",
+      "options": ["Avant les céréales", "Après les céréales"],
+      "correct_index": 1
+    },
+    {
+      "id": 107,
+      "sujet": "nourriture",
+      "text": "Quel est mon snack de prédilection devant une bonne série ou un film ?",
+      "options": ["Du pop-corn salé", "Des M&M's", "Des chips au vinaigre", "Des bonbons"],
+      "correct_index": 1
+    },
+    {
+      "id": 108,
+      "sujet": "nourriture",
+      "text": "Quel est cet aliment un peu \"bizarre\" que j'adore manger alors que les autres trouvent ça chelou ?",
+      "options": ["Des anchois", "Des dattes", "Des câpres", "Du gingembre"],
+      "correct_index": 1
+    },
+    {
+      "id": 109,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Pour le rythme de vie, je me situe dans quelle team ?",
+      "options": ["Team lève-tôt", "Team couche-tard"],
+      "correct_index": 1
+    },
+    {
+      "id": 110,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Combien d'heures de sommeil me faut-il AU MINIMUM pour ne pas être un zombie complet ?",
+      "options": ["4 heures", "6 heures", "8 heures", "10 heures"],
+      "correct_index": 0
+    },
+    {
+      "id": 111,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Ma réaction quand mon réveil sonne le matin :",
+      "options": ["Je me lève direct", "Snooze infini"],
+      "correct_index": 0
+    },
+    {
+      "id": 112,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Je suis plutôt...",
+      "options": ["Team café", "Team thé", "Team chocolat chaud", "Team eau"],
+      "correct_index": 0
+    },
+    {
+      "id": 113,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Quelle est la toute première chose que je fais mécaniquement en ouvrant les yeux le matin ?",
+      "options": ["Boire un grand verre d'eau", "Aller direct sous la douche", "Regarder mes notifications sur mon téléphone", "Faire des étirements"],
+      "correct_index": 2
+    },
+    {
+      "id": 114,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Quelle est ma saison préférée de l'année ?",
+      "options": ["L'été", "L'automne", "L'hiver", "Le printemps"],
+      "correct_index": 3
+    },
+    {
+      "id": 115,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Niveau gestion du temps et rendez-vous, je suis du genre...",
+      "options": ["Ultra ponctuelle", "Toujours en retard"],
+      "correct_index": 1
+    },
+    {
+      "id": 116,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Quel est l'objet indispensable que je vérifie 3 fois dans mon sac avant de passer la porte ?",
+      "options": ["Mes clés de maison", "Mes AirPods", "Mon baume à lèvres", "Mon portefeuille"],
+      "correct_index": 1
+    },
+    {
+      "id": 117,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Quelle est ma tenue \"confort\" ultime quand je rentre chez moi et que je sais que je ne sors plus du tout ?",
+      "options": ["Un gros jogging", "Un pyjama en satin", "À poil tout simplement", "Un short et un t-shirt"],
+      "correct_index": 2
+    },
+    {
+      "id": 118,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Est-ce que je planifie mes journées à la minute près ou je vis totalement au jour le jour ?",
+      "options": ["Je planifie tout", "Je vis au jour le jour"],
+      "correct_index": 0
+    },
+    {
+      "id": 119,
+      "sujet": "routines_et_style_de_vie",
+      "text": "Quel est le réseau social ou l'application sur laquelle je perds le plus de temps par jour ?",
+      "options": ["TikTok", "Instagram", "Pinterest", "Twitter / X"],
+      "correct_index": 1
+    },
+    {
+      "id": 120,
+      "sujet": "hot_takes",
+      "text": "L'été, la plage et le soleil lourd, pour moi c'est :",
+      "options": ["Le paradis absolu", "L'enfer sur terre"],
+      "correct_index": 0
+    },
+    {
+      "id": 121,
+      "sujet": "hot_takes",
+      "text": "Les sushis et la nourriture japonaise en général, c'est :",
+      "options": ["Une masterclass totale", "Complètement surcoté"],
+      "correct_index": 0
+    },
+    {
+      "id": 122,
+      "sujet": "hot_takes",
+      "text": "Les potes qui racontent leur vie dans des notes vocales de 5 minutes, je trouve ça :",
+      "options": ["Ultra pratique, j'adore", "Une purge absolue, je n'écoute jamais"],
+      "correct_index": 0
+    },
+    {
+      "id": 123,
+      "sujet": "hot_takes",
+      "text": "Pour moi, la coriandre dans un plat, ça a un goût de :",
+      "options": ["Savon (c'est immonde)", "Aromate qui donne du goût"],
+      "correct_index": 0
+    },
+    {
+      "id": 124,
+      "sujet": "hot_takes",
+      "text": "Les films Marvel et de super-héros au cinéma, pour moi c'est :",
+      "options": ["Le cinéma ultime, j'adore", "Un ennui mortel"],
+      "correct_index": 1
+    },
+    {
+      "id": 125,
+      "sujet": "hot_takes",
+      "text": "L'astrologie et les signes du zodiaque, c'est :",
+      "options": ["Une énorme connerie", "Un truc intéressant avec un fond de vérité"],
+      "correct_index": 0
+    },
+    {
+      "id": 126,
+      "sujet": "hot_takes",
+      "text": "Quand les gros hits du moment passent en boucle à la radio, ma réaction c'est :",
+      "options": ["Ça me saigne les oreilles, je coupe", "J'adore et je chante à fond dessus"],
+      "correct_index": 1
+    },
+    {
+      "id": 127,
+      "sujet": "hot_takes",
+      "text": "Si on m'organise une fête d'anniversaire surprise, c'est :",
+      "options": ["Mon rêve absolu, le plus beau cadeau", "Ma pire hantise sociale, je fuis"],
+      "correct_index": 0
+    },
+    {
+      "id": 128,
+      "sujet": "hot_takes",
+      "text": "Dans le débat ultime des chocolats, je choisis :",
+      "options": ["Le chocolat noir et RIEN d'autre (le seul vrai chocolat)", "Le chocolat au lait / blanc (le noir c'est une arnaque amère)"],
+      "correct_index": 0
+    },
+    {
+      "id": 129,
+      "sujet": "hot_takes",
+      "text": "L'eau gazeuse, pour moi c'est :",
+      "options": ["La meilleure boisson rafraîchissante", "Beurk, de l'eau qui pique qui n'a aucun sens"],
+      "correct_index": 1
+    },
+    {
+      "id": 130,
+      "sujet": "hot_takes",
+      "text": "L'impact de TikTok et des formats \"Shorts\" sur le monde :",
+      "options": ["C'est nul / une perte de temps", "C'est la meilleure invention pour ne pas s'ennuyer"],
+      "correct_index": 0
+    },
+    {
+      "id": 131,
+      "sujet": "hot_takes",
+      "text": "Sur mon téléphone et mon PC, le mode sombre est :",
+      "options": ["Obligatoire pour TOUT, le mode clair brûle les yeux", "Facultatif, le mode clair ne me dérange pas du tout"],
+      "correct_index": 0
+    },
+    {
+      "id": 132,
+      "sujet": "hot_takes",
+      "text": "Pour lire, quel est mon camp de prédilection ?",
+      "options": ["Le papier, rien ne remplace l'odeur et le toucher du livre", "La liseuse (Kindle, Kobo...), c'est 100 fois plus pratique"],
+      "correct_index": 0
+    },
+    {
+      "id": 133,
+      "sujet": "hot_takes",
+      "text": "Dormir avec des chaussettes en hiver, c'est :",
+      "options": ["Le confort absolu", "Non, c'est juste horrible (comportement de tueur en série)"],
+      "correct_index": 1
+    },
+    {
+      "id": 134,
+      "sujet": "hot_takes",
+      "text": "Pour moi, des vacances au camping, ça évoque :",
+      "options": ["Des moments super conviviaux et sympas", "L'enfer absolu de l'inconfort et des insectes"],
+      "correct_index": 0
+    },
+    {
+      "id": 135,
+      "sujet": "hot_takes",
+      "text": "La douche, c'est à quel moment de la journée ?",
+      "options": ["Le matin évidemment", "Le soir obligatoirement"],
+      "correct_index": 0
+    },
+    {
+      "id": 136,
+      "sujet": "hot_takes",
+      "text": "Une journée dans un parc d'attractions (Disney, Astérix...), c'est :",
+      "options": ["Une journée magique, j'adore ça", "Une arnaque hors de prix pour faire 3h de queue"],
+      "correct_index": 0
+    },
+    {
+      "id": 137,
+      "sujet": "hot_takes",
+      "text": "Quand je vois les bébés des autres, je me dis :",
+      "options": ["Oh c'est trop mimi !", "C'est juste bruyant et pas si incroyable"],
+      "correct_index": 0
+    },
+    {
+      "id": 138,
+      "sujet": "hot_takes",
+      "text": "Dans le match ultime de la supériorité animale :",
+      "options": ["Les chats gagnent sur tous les plans", "Les chiens restent les meilleurs"],
+      "correct_index": 0
+    },
+    {
+      "id": 139,
+      "sujet": "hot_takes",
+      "text": "La télé-réalité (Les Cinquante, Koh-Lanta, Loups-Garous, etc.), pour moi c'est :",
+      "options": ["C'est un grand NON, je ne regarde pas", "Un plaisir coupable trop cool à regarder"],
+      "correct_index": 0
+    },
+    {
+      "id": 140,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui est malpoli ou désagréable avec les serveurs au restaurant ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 141,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui met 24 heures à répondre à un SMS alors qu'il est tout le temps sur son téléphone ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 142,
+      "sujet": "red_flags",
+      "text": "Les gens qui mâchent leur chewing-gum la bouche ouverte (bruit de mastication) ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 0
+    },
+    {
+      "id": 143,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui critique absolument tout le monde dès qu'ils ont le dos tour ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 144,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui n'a aucun second degré et prend tout au premier degré ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 145,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui n'aime pas du tout les animaux (ou pire, les chats) ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 146,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui est incapable de s'excuser quand il a tort ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 147,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui parle trop de son ex ou de son passé dès les premiers rendez-vous ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 148,
+      "sujet": "red_flags",
+      "text": "La jalousie excessive (vouloir contrôler tes faits et gestes) ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 149,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui a 15 minutes de retard systématiquement à vos rendez-vous ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 150,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui écoute sa musique ou ses vidéos à fond sans écouteurs dans les lieux publics ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 151,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui coupe tout le temps la parole pour ramener l'attention sur lui ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 152,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui ne propose jamais de payer ou de partager l'addition au resto ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 153,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui laisse traîner ses chaussettes sales par terre ou ne débarrasse jamais sa table ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 154,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui est ultra fusionnel et veut te voir ou t'écrire absolument TOUS les jours ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 0
+    },
+    {
+      "id": 155,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui n'a aucune ambition pro ou personnelle et se laisse totalement vivre ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 156,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui annule un plan à la dernière minute sans vraie raison valable ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 157,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui passe sa vie sur son téléphone quand vous êtes en tête-à-tête au resto ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 158,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui fait des fautes d'orthographe horribles à CHAQUE message (\"sa va ?\", \"comme même\") ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 159,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui chante (très) faux mais à fond sous la douche ou en voiture ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 0
+    },
+    {
+      "id": 160,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui met du ketchup ou de la sauce partout, même dans les plats raffinés ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 161,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui a une passion un peu \"geek\" ou enfantine (collections, figurines, jeux) ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 0
+    },
+    {
+      "id": 162,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui refuse de regarder des films sous-titrés (VOSTFR) et veut uniquement de la VF ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 0
+    },
+    {
+      "id": 163,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui met des plombes à se préparer dans la salle de bain avant de sortir ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 0
+    },
+    {
+      "id": 164,
+      "sujet": "red_flags",
+      "text": "Quelqu'un qui dort jusqu'à 14h tous les week-ends ?",
+      "options": ["Oui (Ça passe)", "Non (Red Flag)"],
+      "correct_index": 1
+    },
+    {
+      "id": 165,
+      "sujet": "musique",
+      "text": "De quel instrument est-ce que je joue depuis des années ?",
+      "options": ["Guitare", "Piano", "Violon", "Batterie"],
+      "correct_index": 1
+    },
+    {
+      "id": 166,
+      "sujet": "musique",
+      "text": "Depuis combien d'années est-ce que je pratique la musique ?",
+      "options": ["3 ans", "6 ans", "12 ans", "15 ans"],
+      "correct_index": 2
+    },
+    {
+      "id": 167,
+      "sujet": "musique",
+      "text": "Est-ce que je préfère jouer/créer de la musique seule ou en groupe ?",
+      "options": ["En solo complet", "En groupe, en duo"],
+      "correct_index": 0
+    },
+    {
+      "id": 168,
+      "sujet": "musique",
+      "text": "Quel est l'instrument que j'adorerais secrètement savoir jouer sans jamais avoir appris ?",
+      "options": ["Le saxophone", "La harpe", "La basse électrique", "Le ukulélé"],
+      "correct_index": 0
+    },
+    {
+      "id": 169,
+      "sujet": "musique",
+      "text": "Quel est ma plus grande habitude quand je me mets au piano ?",
+      "options": ["Fermer les yeux pour me concentrer", "Rager sur mes fausses notes", "Enregistrer absolument tout ce que je fais", "Boire un thé avant de commencer"],
+      "correct_index": 1
+    },
+    {
+      "id": 170,
+      "sujet": "musique",
+      "text": "À quoi ressemble mon compteur d'heures d'écoute de musique sur l'année 2025 ?",
+      "options": ["Un score très faible, j'écoute peu de musique", "Un chiffre totalement astronomique et énorme", "La moyenne classique"],
+      "correct_index": 1
+    },
+    {
+      "id": 171,
+      "sujet": "musique",
+      "text": "Quel a été mon artiste numéro 1 absolu le plus écouté de mon année 2025 ?",
+      "options": ["The Weeknd", "Lana Del Rey", "Cigarettes After Sex", "Billie Eilish"],
+      "correct_index": 2
+    },
+    {
+      "id": 172,
+      "sujet": "musique",
+      "text": "Quel était le style musical ou le genre prédominant dans mes playlists en 2025 ?",
+      "options": ["Rock / Métal", "Pop / Rap", "Électro / Techno", "Musique classique / Jazz"],
+      "correct_index": 1
+    },
+    {
+      "id": 173,
+      "sujet": "musique",
+      "text": "Quelle est la chanson que j'ai saignée en boucle en 2025 jusqu'à la limite de l'overdose ?",
+      "options": ["Delilah de Bea and Her Business", "Starboy de The Weeknd", "Apocalypse de Cigarettes After Sex", "Cruel Summer de Taylor Swift"],
+      "correct_index": 0
+    },
+    {
+      "id": 174,
+      "sujet": "musique",
+      "text": "Dans quel pourcentage de \"top auditeurs mondiaux\" je me situais pour mon artiste préféré en 2025 ?",
+      "options": ["5%", "1%", "0.5%", "0.02%"],
+      "correct_index": 3
+    },
+    {
+      "id": 175,
+      "sujet": "musique",
+      "text": "Quel est le style de musique que je ne peux absolument PAS encadrer ?",
+      "options": ["Le Reggae", "La K-Pop", "Le Death Metal", "La Country"],
+      "correct_index": 2
+    },
+    {
+      "id": 176,
+      "sujet": "musique",
+      "text": "Pour écouter ma musique au quotidien (boulot, trajets, marche...), je suis dans quelle team ?",
+      "options": ["Team gros casque", "Team AirPods"],
+      "correct_index": 1
+    },
+    {
+      "id": 177,
+      "sujet": "musique",
+      "text": "Comment est-ce que je consomme la musique au quotidien ?",
+      "options": ["Albums entiers du début à la fin", "Playlist aléatoire"],
+      "correct_index": 1
+    },
+    {
+      "id": 178,
+      "sujet": "musique",
+      "text": "Quel est le tout premier concert marquant où je suis allée ?",
+      "options": ["Coldplay", "The Weeknd", "Travis Scott", "Orelsan"],
+      "correct_index": 1
+    },
+    {
+      "id": 179,
+      "sujet": "musique",
+      "text": "Quelle est ma chanson \"plaisir coupable\" absolue, un peu honteuse mais que je connais par cœur sur le bout des doigts ?",
+      "options": ["Une chanson de Lorie", "Un son de Colonel Reyel", "Du René la Taupe", "Du Soprano"],
+      "correct_index": 1
+    },
+    {
+      "id": 180,
+      "sujet": "anecdotes_et_lore_bonus",
+      "text": "Pourquoi est-ce que je déteste regarder des films ou des séries de manière générale ?",
+      "options": ["Parce que je trouve que c'est trop long", "Parce que je n'aime pas les histoires fictives", "Parce que je préfère lire", "Parce que ça me stresse"],
+      "correct_index": 0
+    },
+    {
+      "id": 181,
+      "sujet": "anecdotes_et_lore_bonus",
+      "text": "Quel est le SEUL film de ma vie entière que j'ai regardé deux fois ?",
+      "options": ["Astérix & Obélix : Mission Cléopâtre", "La Tour Montparnasse Infernale", "Inception", "Le dîner de cons"],
+      "correct_index": 1
+    }
+  ]
+}
